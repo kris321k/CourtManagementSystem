@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CourtManagementSystem.API/CourtManagementSystem.API.csproj" />
+  <Project Path="CourtManagementSystem.Application/CourtManagementSystem.Application.csproj" />
+  <Project Path="CourtManagementSystem.Common/CourtManagementSystem.Common.csproj" />
+  <Project Path="CourtManagementSystem.Domain/CourtManagementSystem.Domain.csproj" />
+  <Project Path="CourtManagementSystem.Infrastructure/CourtManagementSystem.Infrastructure.csproj" />
+  <Project Path="CourtManagementSystem.Tests/CourtManagementSystem.Tests.csproj" />
+</Solution>
